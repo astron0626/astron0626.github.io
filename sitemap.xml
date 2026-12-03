@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://sibiz.co.kr/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://sibiz.co.kr/</loc></url>
+  <url><loc>https://sibiz.co.kr/policy-fund.html</loc></url>
+  <url><loc>https://sibiz.co.kr/facility-fund.html</loc></url>
+  <url><loc>https://sibiz.co.kr/certification.html</loc></url>
+  <url><loc>https://sibiz.co.kr/iso.html</loc></url>
+  <url><loc>https://sibiz.co.kr/tax.html</loc></url>
+  <url><loc>https://sibiz.co.kr/solar.html</loc></url>
+  <url><loc>https://sibiz.co.kr/procurement.html</loc></url>
 </urlset>

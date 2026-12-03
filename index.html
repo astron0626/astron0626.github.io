@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>스마트혁신기업지원센터 (SIBSC) | 기업 자금·인증 컨설팅</title>
+    <title>스마트혁신기업지원센터 (SIBSC) | 기업 성장 멘토 · 자금·인증 컨설팅</title>
 
     <!-- SEO 기본 메타태그 -->
-    <meta name="description" content="SIBSC 스마트혁신기업지원센터는 공장·시설 자금, 정부지원사업 매칭, R&D 및 기술 인증(벤처, 메인비즈, 이노비즈, ISO)까지 기업 성장을 위한 전략적 컨설팅을 제공합니다.">
+    <meta name="description" content="SIBSC 스마트혁신기업지원센터는 정책자금·시설자금, 벤처·이노비즈·메인비즈, ISO, 세무, 조달, 태양광까지 전국 기업의 성장 방향을 함께 고민하는 기업 성장 멘토입니다.">
     <meta name="keywords" content="정부지원사업, 시설자금, 정책자금, 기업인증, 이노비즈, 메인비즈, 벤처인증, 스마트팩토리, 경영컨설팅, SIBSC">
     <meta name="author" content="유한회사 스마트혁신 기업지원센터">
     <meta name="robots" content="index, follow">
@@ -14,8 +14,8 @@
     <!-- Open Graph (카카오톡, 페이스북 등 링크 공유 미리보기) -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="스마트혁신기업지원센터 (SIBSC)">
-    <meta property="og:title" content="스마트혁신기업지원센터 (SIBSC) | 기업 자금·인증 컨설팅">
-    <meta property="og:description" content="공장·시설 자금부터 정부지원사업, R&D 기술 인증까지. SIBSC가 귀사의 지속 가능한 성장을 설계합니다.">
+    <meta property="og:title" content="스마트혁신기업지원센터 (SIBSC) | 기업 성장 멘토">
+    <meta property="og:description" content="자금·인증·세무·조달까지, 무엇을 언제 어떻게 준비할지 대표님과 함께 고민합니다. 전국 어디서나 SIBSC와 상담하세요.">
     <meta property="og:image" content="https://sibiz.co.kr/images/main.jpg">
     <meta property="og:url" content="https://sibiz.co.kr/">
     <meta property="og:locale" content="ko_KR">
@@ -25,21 +25,48 @@
     <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-180.png">
 
+    <!-- 구조화 데이터 (검색엔진 기업정보 노출) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "스마트혁신기업지원센터 (SIBSC)",
+      "legalName": "유한회사 스마트혁신 기업지원센터",
+      "url": "https://sibiz.co.kr/",
+      "logo": "https://sibiz.co.kr/images/SIBSC_LOGO.png",
+      "image": "https://sibiz.co.kr/images/main.jpg",
+      "description": "정책자금·시설자금, 기업인증, ISO, 세무, 조달, 태양광 분야 기업 성장 멘토링 및 컨설팅",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "용머리로 94, 4층 425호",
+        "addressLocality": "전주시 완산구",
+        "addressRegion": "전북특별자치도",
+        "addressCountry": "KR"
+      },
+      "areaServed": "KR"
+    }
+    </script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;600;700&display=swap');
-        
-        body { font-family: 'Pretendard', sans-serif; word-break: keep-all; }
+        body { font-family: 'Pretendard Variable', Pretendard, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; word-break: keep-all; -webkit-font-smoothing: antialiased; letter-spacing: -0.01em; }
+
+        .section-eyebrow { display:inline-block; font-size:12px; font-weight:800; letter-spacing:.2em; text-transform:uppercase; color:var(--accent); }
+        .faq-item[open] .faq-icon { transform: rotate(45deg); }
+        .faq-item summary::-webkit-details-marker { display:none; }
+        .faq-item summary { list-style:none; }
+        .step-line { background: var(--accent); }
         
         .gradient-text {
-            background: linear-gradient(90deg, #624694 0%, #E57D3B 100%);
+            background: var(--accent);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
         .gradient-button {
-            background: linear-gradient(90deg, #624694 0%, #E57D3B 100%);
+            background: var(--accent);
             transition: all 0.3s ease;
         }
         .gradient-button:hover {
@@ -49,9 +76,6 @@
         
         html { scroll-behavior: smooth; }
 
-        #navbar.nav-top .nav-link { color: rgba(255, 255, 255, 0.95); text-shadow: 0 2px 4px rgba(0,0,0,0.8); }
-        #navbar.nav-top .logo-text { color: white; text-shadow: 0 2px 10px rgba(0,0,0,0.9); }
-        #navbar.nav-top .logo-icon-text { fill: white; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.8)); }
 
         .nav-scrolled {
             background: rgba(255, 255, 255, 0.98);
@@ -60,8 +84,6 @@
             box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
         }
         .nav-scrolled .nav-link, .nav-scrolled .logo-text { color: #111827 !important; text-shadow: none !important; }
-        .nav-scrolled .logo-icon-bg { fill: url(#logoGradient); filter: none; }
-        .nav-scrolled .logo-icon-text { fill: #111827; filter: none; }
 
         .hero-overlay {
             background: linear-gradient(to bottom, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.8) 100%);
@@ -114,36 +136,56 @@
         /* 지원사업 공고 리스트 커스텀 스크롤바 */
         .announcement-scroll::-webkit-scrollbar { width: 6px; }
         .announcement-scroll::-webkit-scrollbar-track { background: #f3f4f6; border-radius: 10px; }
-        .announcement-scroll::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #624694 0%, #E57D3B 100%); border-radius: 10px; }
+        .announcement-scroll::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 10px; }
         .announcement-scroll { scrollbar-width: thin; scrollbar-color: #E57D3B #f3f4f6; }
+
+        /* === 컨설팅 톤 팔레트: 네이비 기본 + 오렌지 포인트 === */
+        :root { --navy:#0B2545; --navy-dark:#07162b; --accent:#D9772F; --accent-dark:#C2621F; }
+        .gradient-text { background:none !important; color:var(--accent) !important; -webkit-text-fill-color:var(--accent) !important; }
+        .gradient-button { background:var(--accent) !important; }
+        .gradient-button:hover { background:var(--accent-dark) !important; filter:none !important; }
+        .section-eyebrow { background:none !important; color:var(--accent) !important; -webkit-text-fill-color:var(--accent) !important; }
+        .step-line { background:var(--navy) !important; }
+        .nav-active::after { background:var(--accent) !important; }
+        .nav-scrolled .nav-link { color:#1f2937 !important; }
+        .nav-scrolled .nav-link:hover, .nav-scrolled .nav-active { color:var(--navy) !important; }
+        .announcement-scroll::-webkit-scrollbar-thumb { background:var(--navy) !important; }
+        .announcement-scroll { scrollbar-color:var(--navy) #f3f4f6 !important; }
+        .hero-overlay { background:linear-gradient(to bottom, rgba(7,22,43,.88) 0%, rgba(7,22,43,.6) 50%, rgba(7,22,43,.9) 100%) !important; }
+        .hero-glow { background: radial-gradient(ellipse at 15% 20%, rgba(30,70,130,.55), transparent 55%), radial-gradient(ellipse at 90% 85%, rgba(217,119,47,.14), transparent 50%), #07162b !important; }
     </style>
 </head>
 <body class="bg-white text-gray-900 overflow-x-hidden">
 
-    <nav id="navbar" class="fixed w-full z-50 transition-all duration-500 py-3 md:py-6 px-4 nav-top">
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 px-4 nav-scrolled">
         <div class="max-w-7xl mx-auto flex justify-between items-center">
             <a href="#" class="flex items-center space-x-1.5 md:space-x-3 group">
-                <svg viewBox="0 0 120 40" class="h-6 sm:h-7 md:h-10 w-auto">
-                    <defs>
-                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-                            <stop offset="0%" style="stop-color:#E57D3B;stop-opacity:1" />
-                            <stop offset="100%" style="stop-color:#624694;stop-opacity:1" />
-                        </linearGradient>
-                    </defs>
-                    <path d="M 25 5 L 10 10 L 10 30 L 25 35" fill="none" stroke="url(#logoGradient)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M 15 10 L 5 15 L 5 25 L 15 30" fill="none" stroke="url(#logoGradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
-                    <path d="M 95 5 L 110 10 L 110 30 L 95 35" fill="none" stroke="url(#logoGradient)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M 105 10 L 115 15 L 115 25 L 105 30" fill="none" stroke="url(#logoGradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
-                    <text x="60" y="28" font-family="Pretendard" font-weight="900" font-size="24" fill="currentColor" text-anchor="middle" class="logo-icon-text transition-colors duration-300">SIBSC</text>
-                </svg>
-                <div class="hidden xs:block border-l border-white/30 h-4 md:h-8 mx-1.5 md:mx-3"></div>
-                <span class="logo-text block text-[13px] sm:text-[15px] md:text-xl font-bold tracking-tight text-nowrap transition-all duration-300">스마트혁신기업지원센터</span>
+                <img src="images/SIBSC_LOGO.png" alt="SIBSC 스마트혁신기업지원센터" class="h-11 md:h-14 w-auto">
             </a>
-            
-            <div class="flex items-center space-x-2 md:space-x-10 font-semibold">
-                <a href="#services" class="nav-link hover:opacity-100 opacity-80 transition text-[11px] md:text-base hidden sm:block">지원분야</a>
+
+            <div class="flex items-center space-x-2 md:space-x-7 font-semibold">
+                <div class="hidden xl:flex items-center space-x-6">
+                    <a href="policy-fund.html" class="nav-link transition text-[15px] whitespace-nowrap opacity-80 hover:opacity-100">정책자금</a>
+                    <a href="facility-fund.html" class="nav-link transition text-[15px] whitespace-nowrap opacity-80 hover:opacity-100">시설자금</a>
+                    <a href="certification.html" class="nav-link transition text-[15px] whitespace-nowrap opacity-80 hover:opacity-100">벤처·이노비즈·메인비즈</a>
+                    <a href="iso.html" class="nav-link transition text-[15px] whitespace-nowrap opacity-80 hover:opacity-100">ISO</a>
+                    <a href="tax.html" class="nav-link transition text-[15px] whitespace-nowrap opacity-80 hover:opacity-100">세무</a>
+                    <a href="solar.html" class="nav-link transition text-[15px] whitespace-nowrap opacity-80 hover:opacity-100">태양광</a>
+                    <a href="procurement.html" class="nav-link transition text-[15px] whitespace-nowrap opacity-80 hover:opacity-100">조달등록</a>
+                </div>
                 <a href="#contact" class="gradient-button text-white px-4 sm:px-5 md:px-7 py-1.5 md:py-2.5 rounded-full shadow-lg text-[11px] md:text-base text-nowrap font-bold">상담신청</a>
+                <button type="button" id="menuBtn" aria-label="메뉴 열기" class="xl:hidden nav-link w-9 h-9 flex items-center justify-center text-lg"><i class="fa-solid fa-bars"></i></button>
             </div>
+        </div>
+        <div id="mobileMenu" class="hidden xl:hidden absolute top-full left-0 right-0 bg-white shadow-2xl px-6 pb-6 pt-2 max-h-[80vh] overflow-y-auto">
+            <a href="policy-fund.html" class="flex items-center justify-between py-3.5 border-b border-gray-100 font-bold text-gray-800"><span><i class="fa-solid fa-coins w-6 text-[#D9772F]"></i>정책자금</span><i class="fa-solid fa-chevron-right text-xs text-gray-300"></i></a>
+            <a href="facility-fund.html" class="flex items-center justify-between py-3.5 border-b border-gray-100 font-bold text-gray-800"><span><i class="fa-solid fa-industry w-6 text-[#D9772F]"></i>시설자금</span><i class="fa-solid fa-chevron-right text-xs text-gray-300"></i></a>
+            <a href="certification.html" class="flex items-center justify-between py-3.5 border-b border-gray-100 font-bold text-gray-800"><span><i class="fa-solid fa-award w-6 text-[#D9772F]"></i>벤처·이노비즈·메인비즈</span><i class="fa-solid fa-chevron-right text-xs text-gray-300"></i></a>
+            <a href="iso.html" class="flex items-center justify-between py-3.5 border-b border-gray-100 font-bold text-gray-800"><span><i class="fa-solid fa-certificate w-6 text-[#D9772F]"></i>ISO</span><i class="fa-solid fa-chevron-right text-xs text-gray-300"></i></a>
+            <a href="tax.html" class="flex items-center justify-between py-3.5 border-b border-gray-100 font-bold text-gray-800"><span><i class="fa-solid fa-file-invoice-dollar w-6 text-[#D9772F]"></i>세무</span><i class="fa-solid fa-chevron-right text-xs text-gray-300"></i></a>
+            <a href="solar.html" class="flex items-center justify-between py-3.5 border-b border-gray-100 font-bold text-gray-800"><span><i class="fa-solid fa-solar-panel w-6 text-[#D9772F]"></i>태양광</span><i class="fa-solid fa-chevron-right text-xs text-gray-300"></i></a>
+            <a href="procurement.html" class="flex items-center justify-between py-3.5 border-b border-gray-100 font-bold text-gray-800"><span><i class="fa-solid fa-handshake w-6 text-[#D9772F]"></i>조달등록</span><i class="fa-solid fa-chevron-right text-xs text-gray-300"></i></a>
+            <a href="#contact" class="block mt-5 gradient-button text-white text-center py-3.5 rounded-xl font-bold">무료 상담 신청</a>
         </div>
     </nav>
 
@@ -155,135 +197,182 @@
 
         <div class="relative z-10 max-w-7xl mx-auto px-5 md:px-6 w-full mt-6 md:mt-0">
             <div data-aos="fade-up" data-aos-duration="1200" class="max-w-3xl">
-                <span class="inline-block py-1 px-2.5 md:px-3 rounded bg-orange-600 text-white text-[9px] md:text-xs font-bold mb-3 md:mb-6 tracking-widest uppercase shadow-lg">Certified Consulting Group</span>
+                <span class="inline-block py-1 px-2.5 md:px-3 rounded border border-white/30 bg-white/10 backdrop-blur-md text-white text-[9px] md:text-xs font-bold mb-3 md:mb-6 tracking-widest uppercase shadow-lg">Business Growth Mentor</span>
                 <h1 class="text-3xl sm:text-4xl md:text-6xl font-extrabold mb-4 md:mb-8 leading-tight text-white drop-shadow-2xl break-keep">
-                    기업의 가치를 높이는<br>
-                    전략적 <span class="gradient-text drop-shadow-none text-white">경영 마스터플랜</span>
+                    혼자 고민하지 마세요,<br>
+                    대표님 곁의 <span class="gradient-text drop-shadow-none text-white">성장 멘토</span>
                 </h1>
                 <p class="text-sm sm:text-base md:text-2xl text-gray-200 mb-6 md:mb-12 font-medium leading-relaxed drop-shadow-lg break-keep">
-                    혁신 기술 고도화부터 안정적인 자금 확보까지,<br class="hidden sm:block">
-                    SIBSC가 귀사의 지속 가능한 성장을 정교하게 설계합니다.
+                    자금·인증·세무·조달까지, 무엇을 언제 어떻게 준비해야 할지<br class="hidden sm:block">
+                    기업의 상황을 먼저 이해하고 최선의 방향을 함께 찾습니다.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-3 md:gap-4 w-full sm:w-auto">
                     <a href="#contact" class="gradient-button text-white px-6 py-3.5 md:px-10 md:py-4 rounded-xl font-bold text-base md:text-lg shadow-2xl text-center w-full sm:w-auto">지금 무료 상담예약</a>
+                    <a href="#fields" class="px-6 py-3.5 md:px-10 md:py-4 rounded-xl font-bold text-base md:text-lg text-white text-center w-full sm:w-auto border border-white/40 bg-white/10 backdrop-blur-md hover:bg-white/20 transition">지원분야 살펴보기</a>
+                </div>
+                <div class="flex flex-wrap gap-x-5 gap-y-2 mt-6 md:mt-10 text-[12px] md:text-sm text-gray-300 font-medium">
+                    <span><i class="fa-solid fa-circle-check text-[#E08A45] mr-1.5"></i>정책자금 · 시설자금</span>
+                    <span><i class="fa-solid fa-circle-check text-[#E08A45] mr-1.5"></i>기업인증 · ISO</span>
+                    <span><i class="fa-solid fa-circle-check text-[#E08A45] mr-1.5"></i>세무 · 절세</span>
+                    <span><i class="fa-solid fa-circle-check text-[#E08A45] mr-1.5"></i>조달 · 태양광</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="py-6 md:py-10 bg-gray-900 text-white">
-        <div class="max-w-7xl mx-auto px-4 md:px-6">
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
-                <div class="text-center" data-aos="zoom-in">
-                    <div class="text-2xl sm:text-3xl md:text-4xl font-black text-orange-400">1,200억+</div>
-                    <p class="text-[10px] md:text-[11px] text-gray-400 mt-0.5 uppercase tracking-widest">누적 자금 조달</p>
-                </div>
-                <div class="text-center" data-aos="zoom-in" data-aos-delay="100">
-                    <div class="text-2xl sm:text-3xl md:text-4xl font-black text-orange-400">500건+</div>
-                    <p class="text-[10px] md:text-[11px] text-gray-400 mt-0.5 uppercase tracking-widest">정부사업 선정</p>
-                </div>
-                <div class="text-center" data-aos="zoom-in" data-aos-delay="200">
-                    <div class="text-2xl sm:text-3xl md:text-4xl font-black text-orange-400">95%</div>
-                    <p class="text-[10px] md:text-[11px] text-gray-400 mt-0.5 uppercase tracking-widest">컨설팅 성공률</p>
-                </div>
-                <div class="text-center" data-aos="zoom-in" data-aos-delay="300">
-                    <div class="text-2xl sm:text-3xl md:text-4xl font-black text-orange-400">전국지원</div>
-                    <p class="text-[10px] md:text-[11px] text-gray-400 mt-0.5 uppercase tracking-widest">전문가 네트워크</p>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <section id="services" class="py-16 md:py-32 bg-white px-5 md:px-6">
+    <!-- 분야별 상세 안내 -->
+    <section id="fields" class="py-16 md:py-28 bg-white scroll-mt-16 px-5 md:px-6">
         <div class="max-w-7xl mx-auto">
-            <div class="max-w-2xl mb-8 md:mb-12 text-center md:text-left mx-auto md:mx-0" data-aos="fade-up">
-                <h2 class="text-3xl md:text-5xl font-black mb-4 md:mb-6 tracking-tight text-gray-900 leading-tight break-keep">핵심 지원 분야</h2>
-                <p class="text-gray-500 text-base md:text-xl font-medium break-keep">SIBSC는 실무 중심의 고도화된 금융 및 기술 지원 서비스를 제공합니다.</p>
+            <div class="text-center md:text-left mb-8 md:mb-12" data-aos="fade-up">
+                <span class="section-eyebrow mb-3">Our Expertise</span>
+                <h2 class="text-3xl md:text-5xl font-black tracking-tight text-gray-900 leading-tight break-keep">핵심 지원 분야</h2>
+                <p class="text-gray-500 text-base md:text-lg font-medium mt-4 break-keep">성장 단계마다 필요한 것은 다릅니다. 지금 귀사에 맞는 분야부터 살펴보세요.</p>
             </div>
-            
-            <!-- 모바일: 사진 오버레이형 (텍스트는 상단 여백, 아이콘은 하단) -->
-            <div class="md:hidden relative rounded-[1.5rem] overflow-hidden shadow-2xl aspect-[3/4]" data-aos="fade-up" data-aos-delay="100">
-                <img id="display-img-m" src="images/s1-portrait.jpg?v=2" class="absolute inset-0 w-full h-full object-cover object-top transition-opacity duration-500 opacity-100">
-                <div class="absolute inset-x-0 top-0 h-2/5 bg-gradient-to-b from-black/55 to-transparent"></div>
-                <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-black/60 to-transparent"></div>
-
-                <div class="absolute top-0 inset-x-0 z-20 p-6">
-                    <h3 id="display-title-m" class="text-xl font-bold text-white mb-2 break-keep drop-shadow-lg">공장 및 시설 자금 지원</h3>
-                    <p id="display-desc-m" class="text-gray-100 text-sm leading-relaxed break-keep drop-shadow-md">
-                        신축 공장 설립, 이전, 시설 도입을 위한 최적의 자금 로드맵을 제시하며,
-                        <span class="text-orange-300 font-semibold">금리 및 자부담 완화, 취득세 감면 혜택</span> 등을 통해 재무 부담을 최소화합니다.
-                    </p>
-                </div>
-
-                <div class="absolute bottom-4 inset-x-0 z-20 flex justify-center gap-3">
-                    <button onclick="changeService(0)" class="service-tab-m active shrink-0 flex items-center justify-center w-11 h-11 rounded-full transition-all duration-300 bg-gradient-to-r from-[#624694] to-[#E57D3B] text-white shadow-md">
-                        <i class="fa-solid fa-industry text-sm"></i>
-                    </button>
-                    <button onclick="changeService(1)" class="service-tab-m shrink-0 flex items-center justify-center w-11 h-11 rounded-full transition-all duration-300 bg-black/40 backdrop-blur-md border border-white/20 text-white/80">
-                        <i class="fa-solid fa-file-contract text-sm"></i>
-                    </button>
-                    <button onclick="changeService(2)" class="service-tab-m shrink-0 flex items-center justify-center w-11 h-11 rounded-full transition-all duration-300 bg-black/40 backdrop-blur-md border border-white/20 text-white/80">
-                        <i class="fa-solid fa-microscope text-sm"></i>
-                    </button>
-                    <button onclick="changeService(3)" class="service-tab-m shrink-0 flex items-center justify-center w-11 h-11 rounded-full transition-all duration-300 bg-black/40 backdrop-blur-md border border-white/20 text-white/80">
-                        <i class="fa-solid fa-file-invoice-dollar text-sm"></i>
-                    </button>
-                </div>
-            </div>
-
-
-            <!-- 데스크톱: 오버레이형 레이아웃 -->
-            <div class="hidden md:block w-full md:h-[650px] relative rounded-[2rem] overflow-hidden group shadow-2xl" data-aos="fade-up" data-aos-delay="100">
-                <img id="display-img" src="images/s1.jpg?v=2" class="absolute inset-0 w-full h-full object-cover object-center transition-all duration-500 opacity-100 scale-105">
-                
-                <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/20 to-black/90 transition-all duration-500"></div>
-
-                <div class="absolute top-8 left-0 right-0 z-20 flex justify-center px-4">
-                    <div class="max-w-4xl flex flex-row items-center justify-center gap-1 bg-black/40 backdrop-blur-md border border-white/20 p-2 rounded-full shadow-2xl">
-                        <button onclick="changeService(0)" class="service-tab active relative flex items-center justify-center space-x-2 py-3.5 px-6 rounded-full transition-all duration-300 bg-gradient-to-r from-[#624694] to-[#E57D3B] text-white shadow-md z-10 scale-105">
-                            <i class="fa-solid fa-industry text-base"></i>
-                            <span class="tab-title font-bold text-base whitespace-nowrap">공장 및 시설 자금</span>
-                        </button>
-                        
-                        <button onclick="changeService(1)" class="service-tab relative flex items-center justify-center space-x-2 py-3.5 px-6 rounded-full transition-all duration-300 text-white/70 hover:text-white hover:bg-white/10 whitespace-nowrap">
-                            <i class="fa-solid fa-file-contract text-base"></i>
-                            <span class="tab-title font-medium text-base">정부 지원 사업</span>
-                        </button>
-
-                        <button onclick="changeService(2)" class="service-tab relative flex items-center justify-center space-x-2 py-3.5 px-6 rounded-full transition-all duration-300 text-white/70 hover:text-white hover:bg-white/10 whitespace-nowrap">
-                            <i class="fa-solid fa-microscope text-base"></i>
-                            <span class="tab-title font-medium text-base">R&D 및 기술 인증</span>
-                        </button>
-
-                        <button onclick="changeService(3)" class="service-tab relative flex items-center justify-center space-x-2 py-3.5 px-6 rounded-full transition-all duration-300 text-white/70 hover:text-white hover:bg-white/10 whitespace-nowrap">
-                            <i class="fa-solid fa-file-invoice-dollar text-base"></i>
-                            <span class="tab-title font-medium text-base">세금 감면</span>
-                        </button>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+                <a href="policy-fund.html" class="group relative bg-white rounded-2xl p-6 md:p-7 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-[#F3C9A6] transition-all duration-300" data-aos="fade-up" data-aos-delay="0">
+                    <div class="w-12 h-12 rounded-xl bg-[#0B2545] flex items-center justify-center mb-5"><i class="fa-solid fa-coins text-white text-lg"></i></div>
+                    <h3 class="font-bold text-lg text-gray-900 mb-2">정책자금</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2">중소벤처기업진흥공단, 신용보증기금, 기술보증기금, 지자체 중소기업육성기금까지.</p>
+                    <span class="inline-flex items-center gap-1.5 text-sm font-bold text-gray-400 group-hover:text-[#C2621F] transition">자세히 보기 <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i></span>
+                </a>
+                <a href="facility-fund.html" class="group relative bg-white rounded-2xl p-6 md:p-7 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-[#F3C9A6] transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 rounded-xl bg-[#0B2545] flex items-center justify-center mb-5"><i class="fa-solid fa-industry text-white text-lg"></i></div>
+                    <h3 class="font-bold text-lg text-gray-900 mb-2">시설자금</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2">공장 신축·매입·이전과 생산설비 도입을 위한 시설자금.</p>
+                    <span class="inline-flex items-center gap-1.5 text-sm font-bold text-gray-400 group-hover:text-[#C2621F] transition">자세히 보기 <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i></span>
+                </a>
+                <a href="certification.html" class="group relative bg-white rounded-2xl p-6 md:p-7 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-[#F3C9A6] transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 rounded-xl bg-[#0B2545] flex items-center justify-center mb-5"><i class="fa-solid fa-award text-white text-lg"></i></div>
+                    <h3 class="font-bold text-lg text-gray-900 mb-2">벤처·이노비즈·메인비즈</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2">벤처기업 확인, 이노비즈·메인비즈 인증, 기업부설연구소 설립까지.</p>
+                    <span class="inline-flex items-center gap-1.5 text-sm font-bold text-gray-400 group-hover:text-[#C2621F] transition">자세히 보기 <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i></span>
+                </a>
+                <a href="iso.html" class="group relative bg-white rounded-2xl p-6 md:p-7 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-[#F3C9A6] transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-12 h-12 rounded-xl bg-[#0B2545] flex items-center justify-center mb-5"><i class="fa-solid fa-certificate text-white text-lg"></i></div>
+                    <h3 class="font-bold text-lg text-gray-900 mb-2">ISO</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2">ISO 심사원 자격 보유 컨설턴트가 심사 관점에서 준비합니다.</p>
+                    <span class="inline-flex items-center gap-1.5 text-sm font-bold text-gray-400 group-hover:text-[#C2621F] transition">자세히 보기 <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i></span>
+                </a>
+                <a href="tax.html" class="group relative bg-white rounded-2xl p-6 md:p-7 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-[#F3C9A6] transition-all duration-300" data-aos="fade-up" data-aos-delay="0">
+                    <div class="w-12 h-12 rounded-xl bg-[#0B2545] flex items-center justify-center mb-5"><i class="fa-solid fa-file-invoice-dollar text-white text-lg"></i></div>
+                    <h3 class="font-bold text-lg text-gray-900 mb-2">세무</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2">통합투자세액공제, 고용세액공제, 연구인력개발비 세액공제, 창업중소기업 감면까지.</p>
+                    <span class="inline-flex items-center gap-1.5 text-sm font-bold text-gray-400 group-hover:text-[#C2621F] transition">자세히 보기 <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i></span>
+                </a>
+                <a href="solar.html" class="group relative bg-white rounded-2xl p-6 md:p-7 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-[#F3C9A6] transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 rounded-xl bg-[#0B2545] flex items-center justify-center mb-5"><i class="fa-solid fa-solar-panel text-white text-lg"></i></div>
+                    <h3 class="font-bold text-lg text-gray-900 mb-2">태양광</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2">공장·창고·축사 지붕을 수익 자산으로.</p>
+                    <span class="inline-flex items-center gap-1.5 text-sm font-bold text-gray-400 group-hover:text-[#C2621F] transition">자세히 보기 <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i></span>
+                </a>
+                <a href="procurement.html" class="group relative bg-white rounded-2xl p-6 md:p-7 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-[#F3C9A6] transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 rounded-xl bg-[#0B2545] flex items-center justify-center mb-5"><i class="fa-solid fa-handshake text-white text-lg"></i></div>
+                    <h3 class="font-bold text-lg text-gray-900 mb-2">조달등록</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2">나라장터 조달업체 등록부터 직접생산확인, 다수공급자계약(MAS), 신인도 가점 확보까지.</p>
+                    <span class="inline-flex items-center gap-1.5 text-sm font-bold text-gray-400 group-hover:text-[#C2621F] transition">자세히 보기 <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i></span>
+                </a>
+                <a href="#contact" class="group rounded-2xl p-6 md:p-7 bg-[#0B2545] text-white shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="300">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center mb-5"><i class="fa-solid fa-comments text-white text-lg"></i></div>
+                        <h3 class="font-bold text-lg mb-2">어떤 분야가 맞을지 모르겠다면</h3>
+                        <p class="text-white/85 text-sm leading-relaxed">무료 진단으로 귀사에 필요한 지원부터 찾아드립니다.</p>
                     </div>
-                </div>
+                    <span class="inline-flex items-center gap-1.5 text-sm font-bold mt-4">무료 상담 신청 <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
 
-                <div class="absolute bottom-0 left-0 right-0 p-10 lg:p-12 z-20 flex flex-col justify-end overflow-hidden">
-                    <div id="display-content" class="transition-all duration-500 translate-y-0 opacity-100">
-                        <h3 id="display-title" class="text-3xl lg:text-4xl font-bold text-white mb-5 drop-shadow-lg break-keep">공장 및 시설 자금 지원</h3>
-                        <p id="display-desc" class="text-gray-200 text-lg leading-relaxed max-w-2xl break-keep drop-shadow-md">
-                            신축 공장 설립, 이전, 시설 도입을 위한 최적의 자금 로드맵을 제시하며,<br class="hidden md:block">
-                            <span class="text-orange-400 font-semibold">금리 및 자부담 완화, 취득세 감면 혜택</span> 등을 통해 재무 부담을 최소화합니다.
-                        </p>
+    <!-- SIBSC 강점 -->
+    <section id="why" class="py-16 md:py-28 bg-gray-50 px-5 md:px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-10 md:mb-16" data-aos="fade-up">
+                <span class="section-eyebrow mb-3">Why SIBSC</span>
+                <h2 class="text-3xl md:text-5xl font-black tracking-tight text-gray-900 leading-tight break-keep">왜 SIBSC인가</h2>
+                <p class="text-gray-500 text-base md:text-lg font-medium mt-4 break-keep">대신 해주는 곳이 아니라, 대표님과 함께 방향을 고민하는 성장 멘토</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+                <div class="bg-white rounded-2xl p-7 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300" data-aos="fade-up">
+                    <div class="w-12 h-12 rounded-xl bg-[#0B2545] flex items-center justify-center mb-5"><i class="fa-solid fa-layer-group text-white text-lg"></i></div>
+                    <h3 class="font-bold text-lg text-gray-900 mb-2">기업 전체를 보는 시각</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">자금·인증·세무·조달을 따로 보지 않고, 기업 전체의 흐름 안에서 우선순위를 함께 정합니다.</p>
+                </div>
+                <div class="bg-white rounded-2xl p-7 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 rounded-xl bg-[#0B2545] flex items-center justify-center mb-5"><i class="fa-solid fa-certificate text-white text-lg"></i></div>
+                    <h3 class="font-bold text-lg text-gray-900 mb-2">평가자의 관점</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">ISO 심사원 자격을 갖춘 전문가가 심사·평가 기관이 실제로 보는 포인트를 짚어드립니다.</p>
+                </div>
+                <div class="bg-white rounded-2xl p-7 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 rounded-xl bg-[#0B2545] flex items-center justify-center mb-5"><i class="fa-solid fa-route text-white text-lg"></i></div>
+                    <h3 class="font-bold text-lg text-gray-900 mb-2">오래 함께하는 동행</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">한 번의 신청으로 끝내지 않습니다. 기업의 다음 단계까지 함께 내다보며 꾸준히 조언합니다.</p>
+                </div>
+                <div class="bg-white rounded-2xl p-7 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-12 h-12 rounded-xl bg-[#0B2545] flex items-center justify-center mb-5"><i class="fa-solid fa-earth-asia text-white text-lg"></i></div>
+                    <h3 class="font-bold text-lg text-gray-900 mb-2">전국 어디서나</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">지역에 관계없이 전국의 기업과 함께합니다. 거리의 제약 없이 상담받으실 수 있습니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 멘토 철학 배너 -->
+    <section class="relative py-20 md:py-32 px-5 md:px-6 overflow-hidden">
+        <img src="images/s2.jpg?v=2" alt="" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-[#07162b]/90 via-[#07162b]/75 to-[#07162b]/55"></div>
+        <div class="relative max-w-5xl mx-auto text-center" data-aos="fade-up">
+            <i class="fa-solid fa-quote-left text-3xl md:text-5xl text-[#E08A45]/80 mb-6 md:mb-8"></i>
+            <p class="text-xl sm:text-2xl md:text-4xl font-bold text-white leading-snug md:leading-snug break-keep">좋은 컨설팅은 대신 해주는 것이 아니라,<br class="hidden sm:block"> 대표님이 <span class="gradient-text">더 나은 결정</span>을 내리도록 돕는 것입니다.</p>
+            <p class="mt-6 md:mt-8 text-gray-300 text-sm md:text-base font-medium tracking-wide">— SIBSC가 일하는 방식</p>
+        </div>
+    </section>
+
+    <!-- 진행 절차 -->
+    <section id="process" class="py-16 md:py-28 bg-white px-5 md:px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-10 md:mb-16" data-aos="fade-up">
+                <span class="section-eyebrow mb-3">Process</span>
+                <h2 class="text-3xl md:text-5xl font-black tracking-tight text-gray-900 leading-tight break-keep">컨설팅 진행 절차</h2>
+                <p class="text-gray-500 text-base md:text-lg font-medium mt-4 break-keep">진단부터 동행까지, 4단계 멘토링 프로세스</p>
+            </div>
+            <div class="relative">
+                <div class="hidden lg:block absolute top-8 left-[12.5%] right-[12.5%] h-0.5 step-line opacity-30"></div>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-6 relative">
+                    <div class="text-center" data-aos="fade-up">
+                        <div class="relative mx-auto w-16 h-16 rounded-full bg-white border-2 border-[#0B2545] flex items-center justify-center mb-5 shadow-lg"><span class="font-black text-xl gradient-text">01</span></div>
+                        <h3 class="font-bold text-lg text-gray-900 mb-2">무료 상담 신청</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed px-4">온라인 양식 접수 후<br>분야별 전문가 배정</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                        <div class="relative mx-auto w-16 h-16 rounded-full bg-white border-2 border-[#0B2545] flex items-center justify-center mb-5 shadow-lg"><span class="font-black text-xl gradient-text">02</span></div>
+                        <h3 class="font-bold text-lg text-gray-900 mb-2">기업 현황 진단</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed px-4">재무·업력·기술 현황 분석으로<br>가능한 자금·사업 도출</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                        <div class="relative mx-auto w-16 h-16 rounded-full bg-white border-2 border-[#0B2545] flex items-center justify-center mb-5 shadow-lg"><span class="font-black text-xl gradient-text">03</span></div>
+                        <h3 class="font-bold text-lg text-gray-900 mb-2">전략 수립</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed px-4">우선순위를 정하고<br>실행 로드맵을 함께 설계</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                        <div class="relative mx-auto w-16 h-16 rounded-full bg-white border-2 border-[#0B2545] flex items-center justify-center mb-5 shadow-lg"><span class="font-black text-xl gradient-text">04</span></div>
+                        <h3 class="font-bold text-lg text-gray-900 mb-2">실행 코칭 · 동행</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed px-4">실행 과정의 판단을 돕고<br>다음 단계까지 함께</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="announcements" class="py-16 md:py-32 bg-white px-5 md:px-6">
+    <section id="announcements" class="py-16 md:py-32 bg-gray-50 px-5 md:px-6">
         <div class="max-w-7xl mx-auto">
             <div class="max-w-2xl mb-8 md:mb-12 text-center md:text-left mx-auto md:mx-0" data-aos="fade-up">
                 <div class="flex items-center gap-2 justify-center md:justify-start mb-3">
                     <span class="relative flex h-2.5 w-2.5">
-                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-400 opacity-75"></span>
-                        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-orange-500"></span>
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#E08A45] opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#D9772F]"></span>
                     </span>
-                    <span class="text-xs md:text-sm font-bold text-orange-600 tracking-widest uppercase">Live Updates</span>
+                    <span class="text-xs md:text-sm font-bold text-[#C2621F] tracking-widest uppercase">Live Updates</span>
                 </div>
                 <h2 class="text-3xl md:text-5xl font-black mb-4 md:mb-6 tracking-tight text-gray-900 leading-tight break-keep">실시간 지원사업 공고</h2>
                 <p class="text-gray-500 text-base md:text-xl font-medium break-keep">하루에도 수십 건씩 쏟아지는 지원사업 공고, SIBSC가 실시간으로 챙겨드립니다.</p>
@@ -296,7 +385,7 @@
             </div>
             <p class="text-right text-[11px] md:text-xs text-gray-400 mb-6">출처: 기업마당(bizinfo.go.kr) 공공데이터</p>
 
-            <a href="#contact" class="group flex flex-col sm:flex-row items-center justify-between gap-4 p-6 md:p-8 rounded-[1.5rem] md:rounded-[2rem] bg-gradient-to-r from-[#624694] to-[#E57D3B] shadow-xl" data-aos="fade-up">
+            <a href="#contact" class="group flex flex-col sm:flex-row items-center justify-between gap-4 p-6 md:p-8 rounded-[1.5rem] md:rounded-[2rem] bg-[#0B2545] shadow-xl" data-aos="fade-up">
                 <div class="text-center sm:text-left">
                     <p class="text-white font-bold text-lg md:text-xl mb-1 break-keep">매일 쏟아지는 수많은 공고, 우리 회사에 맞는 건 따로 있습니다.</p>
                     <p class="text-white/80 text-sm md:text-base break-keep">전문가가 무료로 맞춤 진단해드립니다.</p>
@@ -308,16 +397,48 @@
         </div>
     </section>
 
+    <!-- FAQ -->
+    <section id="faq" class="py-16 md:py-28 bg-white px-5 md:px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-10 md:mb-14" data-aos="fade-up">
+                <span class="section-eyebrow mb-3">FAQ</span>
+                <h2 class="text-3xl md:text-5xl font-black tracking-tight text-gray-900 leading-tight break-keep">자주 묻는 질문</h2>
+            </div>
+            <div class="space-y-3" data-aos="fade-up">
+                <details class="faq-item group bg-gray-50 rounded-2xl border border-gray-100 open:bg-white open:shadow-lg transition">
+                    <summary class="flex justify-between items-center cursor-pointer p-5 md:p-6 font-bold text-gray-900 text-sm md:text-base">상담 비용이 발생하나요?<i class="faq-icon fa-solid fa-plus text-[#D9772F] transition-transform duration-300 ml-4"></i></summary>
+                    <p class="px-5 md:px-6 pb-5 md:pb-6 text-gray-500 text-sm md:text-base leading-relaxed">초기 상담과 기업 진단은 무료입니다. 진행 가능한 자금·사업을 먼저 확인한 뒤, 본 진행 여부를 결정하시면 됩니다.</p>
+                </details>
+                <details class="faq-item group bg-gray-50 rounded-2xl border border-gray-100 open:bg-white open:shadow-lg transition">
+                    <summary class="flex justify-between items-center cursor-pointer p-5 md:p-6 font-bold text-gray-900 text-sm md:text-base">업력이 짧은 기업도 지원받을 수 있나요?<i class="faq-icon fa-solid fa-plus text-[#D9772F] transition-transform duration-300 ml-4"></i></summary>
+                    <p class="px-5 md:px-6 pb-5 md:pb-6 text-gray-500 text-sm md:text-base leading-relaxed">창업기업 전용 자금과 지원사업이 별도로 운영됩니다. 업력·업종·지역에 맞는 사업을 찾아 안내해드립니다.</p>
+                </details>
+                <details class="faq-item group bg-gray-50 rounded-2xl border border-gray-100 open:bg-white open:shadow-lg transition">
+                    <summary class="flex justify-between items-center cursor-pointer p-5 md:p-6 font-bold text-gray-900 text-sm md:text-base">상담 시 어떤 자료를 준비하면 되나요?<i class="faq-icon fa-solid fa-plus text-[#D9772F] transition-transform duration-300 ml-4"></i></summary>
+                    <p class="px-5 md:px-6 pb-5 md:pb-6 text-gray-500 text-sm md:text-base leading-relaxed">사업자등록증과 최근 재무제표가 있으면 정확한 진단이 가능합니다. 자료가 없어도 1차 상담은 진행됩니다.</p>
+                </details>
+                <details class="faq-item group bg-gray-50 rounded-2xl border border-gray-100 open:bg-white open:shadow-lg transition">
+                    <summary class="flex justify-between items-center cursor-pointer p-5 md:p-6 font-bold text-gray-900 text-sm md:text-base">타 지역 기업도 상담 가능한가요?<i class="faq-icon fa-solid fa-plus text-[#D9772F] transition-transform duration-300 ml-4"></i></summary>
+                    <p class="px-5 md:px-6 pb-5 md:pb-6 text-gray-500 text-sm md:text-base leading-relaxed">네. 지역에 관계없이 전국 어디서나 상담이 가능합니다.</p>
+                </details>
+                <details class="faq-item group bg-gray-50 rounded-2xl border border-gray-100 open:bg-white open:shadow-lg transition">
+                    <summary class="flex justify-between items-center cursor-pointer p-5 md:p-6 font-bold text-gray-900 text-sm md:text-base">신청 후 연락은 언제 오나요?<i class="faq-icon fa-solid fa-plus text-[#D9772F] transition-transform duration-300 ml-4"></i></summary>
+                    <p class="px-5 md:px-6 pb-5 md:pb-6 text-gray-500 text-sm md:text-base leading-relaxed">접수 순서대로 분야별 담당 전문가가 배정되어 직접 연락드립니다.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
     <section id="contact" class="py-16 md:py-32 bg-gray-50 px-5 md:px-6 break-keep">
         <div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-8 md:gap-12 lg:gap-20">
             <div class="w-full lg:w-[35%] space-y-4 md:space-y-8" data-aos="fade-right">
                 <h2 class="text-3xl md:text-5xl font-black tracking-tight leading-tight">상담 신청</h2>
-                <p class="text-gray-500 text-base md:text-lg font-medium">검증된 전문가와 함께 귀사의 무한한 성장 가능성을 설계하십시오.</p>
+                <p class="text-gray-500 text-base md:text-lg font-medium">혼자 고민하던 문제, 이제 전문가와 함께 풀어보세요.</p>
                 <p class="text-gray-500 text-sm md:text-base font-medium leading-relaxed pt-1 border-t border-gray-100">상담 희망 내용에 따라 <span class="font-bold text-gray-700">분야별 전문가를 배정</span>하여 순차적으로 연락드리는 예약제로 운영됩니다. 아래 양식으로 신청해주시면, 담당 전문가가 직접 안내드립니다.</p>
 
                 <div class="space-y-4 pt-2">
                     <div class="flex items-start gap-3">
-                        <div class="shrink-0 w-9 h-9 rounded-full bg-gradient-to-r from-[#624694] to-[#E57D3B] flex items-center justify-center">
+                        <div class="shrink-0 w-9 h-9 rounded-full bg-[#0B2545] flex items-center justify-center">
                             <i class="fa-solid fa-magnifying-glass-dollar text-white text-sm"></i>
                         </div>
                         <div>
@@ -326,7 +447,7 @@
                         </div>
                     </div>
                     <div class="flex items-start gap-3">
-                        <div class="shrink-0 w-9 h-9 rounded-full bg-gradient-to-r from-[#624694] to-[#E57D3B] flex items-center justify-center">
+                        <div class="shrink-0 w-9 h-9 rounded-full bg-[#0B2545] flex items-center justify-center">
                             <i class="fa-solid fa-user-check text-white text-sm"></i>
                         </div>
                         <div>
@@ -335,7 +456,7 @@
                         </div>
                     </div>
                     <div class="flex items-start gap-3">
-                        <div class="shrink-0 w-9 h-9 rounded-full bg-gradient-to-r from-[#624694] to-[#E57D3B] flex items-center justify-center">
+                        <div class="shrink-0 w-9 h-9 rounded-full bg-[#0B2545] flex items-center justify-center">
                             <i class="fa-solid fa-map text-white text-sm"></i>
                         </div>
                         <div>
@@ -356,25 +477,25 @@
                     <div class="grid md:grid-cols-2 gap-5 md:gap-6">
                         <div class="space-y-1.5 md:space-y-2">
                             <label class="text-[10px] md:text-xs font-black text-gray-400 tracking-widest ml-1">COMPANY</label>
-                            <input type="text" name="company" required placeholder="회사명" class="w-full px-5 py-3.5 md:px-6 md:py-4.5 bg-gray-50 border border-gray-200 rounded-xl md:rounded-2xl focus:ring-2 focus:ring-orange-500 focus:bg-white outline-none transition-all text-sm md:text-base">
+                            <input type="text" name="company" required placeholder="회사명" class="w-full px-5 py-3.5 md:px-6 md:py-4.5 bg-gray-50 border border-gray-200 rounded-xl md:rounded-2xl focus:ring-2 focus:ring-[#D9772F] focus:bg-white outline-none transition-all text-sm md:text-base">
                         </div>
                         <div class="space-y-1.5 md:space-y-2">
                             <label class="text-[10px] md:text-xs font-black text-gray-400 tracking-widest ml-1">REPRESENTATIVE</label>
-                            <input type="text" name="bizNo" placeholder="대표자명" class="w-full px-5 py-3.5 md:px-6 md:py-4.5 bg-gray-50 border border-gray-200 rounded-xl md:rounded-2xl focus:ring-2 focus:ring-orange-500 focus:bg-white outline-none transition-all text-sm md:text-base">
+                            <input type="text" name="bizNo" placeholder="대표자명" class="w-full px-5 py-3.5 md:px-6 md:py-4.5 bg-gray-50 border border-gray-200 rounded-xl md:rounded-2xl focus:ring-2 focus:ring-[#D9772F] focus:bg-white outline-none transition-all text-sm md:text-base">
                         </div>
                     </div>
                     <div class="space-y-1.5 md:space-y-2">
                         <label class="text-[10px] md:text-xs font-black text-gray-400 tracking-widest ml-1">PHONE</label>
-                        <input type="tel" name="phone" id="phoneInput" required placeholder="연락처 (010-0000-0000)" class="w-full px-5 py-3.5 md:px-6 md:py-4.5 bg-gray-50 border border-gray-200 rounded-xl md:rounded-2xl focus:ring-2 focus:ring-orange-500 focus:bg-white outline-none transition-all text-sm md:text-base">
+                        <input type="tel" name="phone" id="phoneInput" required placeholder="연락처 (010-0000-0000)" class="w-full px-5 py-3.5 md:px-6 md:py-4.5 bg-gray-50 border border-gray-200 rounded-xl md:rounded-2xl focus:ring-2 focus:ring-[#D9772F] focus:bg-white outline-none transition-all text-sm md:text-base">
                     </div>
                     <div class="space-y-1.5 md:space-y-2">
                         <label class="text-[10px] md:text-xs font-black text-gray-400 tracking-widest ml-1 break-keep uppercase">INQUIRY</label>
-                        <textarea name="message" rows="4" required placeholder="상담 희망 내용을 간단히 기재해 주세요" class="w-full px-5 py-3.5 md:px-6 md:py-4.5 bg-gray-50 border border-gray-200 rounded-xl md:rounded-2xl focus:ring-2 focus:ring-orange-500 focus:bg-white outline-none transition-all text-sm md:text-base"></textarea>
+                        <textarea name="message" rows="4" required placeholder="상담 희망 내용을 간단히 기재해 주세요" class="w-full px-5 py-3.5 md:px-6 md:py-4.5 bg-gray-50 border border-gray-200 rounded-xl md:rounded-2xl focus:ring-2 focus:ring-[#D9772F] focus:bg-white outline-none transition-all text-sm md:text-base"></textarea>
                     </div>
                     <div class="flex items-center space-x-3 p-3.5 md:p-4 bg-gray-50 rounded-xl md:rounded-2xl border border-gray-100">
-                        <input type="checkbox" id="privacy" required class="w-4 h-4 md:w-5 md:h-5 accent-orange-600 rounded">
+                        <input type="checkbox" id="privacy" required class="w-4 h-4 md:w-5 md:h-5 accent-[#C2621F] rounded">
                         <label for="privacy" class="text-[11px] md:text-xs text-gray-500 font-medium cursor-pointer leading-snug">
-                            [필수] <span onclick="openModal()" class="underline text-orange-600 font-bold">개인정보 수집 및 활용</span>에 동의합니다.
+                            [필수] <span onclick="openModal()" class="underline text-[#C2621F] font-bold">개인정보 수집 및 활용</span>에 동의합니다.
                         </label>
                     </div>
                     <button type="submit" id="submitBtn" class="w-full gradient-button text-white py-4 md:py-5 rounded-xl md:rounded-2xl font-black text-lg md:text-xl shadow-xl flex items-center justify-center space-x-2 md:space-x-3 transition">
@@ -409,15 +530,36 @@
         </div>
     </div>
 
-    <footer class="bg-gray-950 text-gray-600 py-12 md:py-16 px-5 md:px-6">
+    <!-- 모바일 하단 고정 상담 버튼 -->
+    <a href="#contact" id="mobileCta" class="md:hidden fixed bottom-4 inset-x-4 z-40 gradient-button text-white text-center py-4 rounded-2xl font-bold shadow-2xl translate-y-24 transition-transform duration-300">
+        <i class="fa-solid fa-comments mr-2"></i>무료 상담 신청하기
+    </a>
+
+    <footer class="bg-[#07162b] text-gray-500 py-12 md:py-16 px-5 md:px-6">
         <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between gap-8 pb-8 md:pb-10 mb-8 md:mb-10 border-b border-white/10">
+                <div>
+                    <p class="text-white font-black text-xl tracking-tight mb-2">SIBSC <span class="text-gray-400 font-bold text-base ml-1">스마트혁신기업지원센터</span></p>
+                    <p class="text-gray-500 text-sm leading-relaxed max-w-md">자금 · 기업인증 · ISO · 세무 · 태양광 · 조달까지,<br>기업 성장의 모든 단계에서 곁을 지키는 멘토가 되겠습니다.</p>
+                </div>
+                <div class="flex flex-wrap gap-x-7 gap-y-3 text-sm text-gray-400 font-medium md:max-w-lg md:justify-end">
+                    <a href="policy-fund.html" class="hover:text-white transition">정책자금</a>
+                    <a href="facility-fund.html" class="hover:text-white transition">시설자금</a>
+                    <a href="certification.html" class="hover:text-white transition">벤처·이노비즈·메인비즈</a>
+                    <a href="iso.html" class="hover:text-white transition">ISO</a>
+                    <a href="tax.html" class="hover:text-white transition">세무</a>
+                    <a href="solar.html" class="hover:text-white transition">태양광</a>
+                    <a href="procurement.html" class="hover:text-white transition">조달등록</a>
+                    <button type="button" onclick="openModal()" class="hover:text-white transition text-gray-300 font-bold">개인정보처리방침</button>
+                </div>
+            </div>
             <div class="flex flex-col md:flex-row justify-between text-[11px] md:text-xs space-y-4 md:space-y-0 opacity-70">
                 <div class="flex flex-col gap-y-3" id="footer-obf-area">
                     <!-- 보안: 정보 난독화 영역 -->
                     <p class="animate-pulse">Loading contact info...</p>
                 </div>
                 <div class="self-end mt-4 md:mt-0 font-medium">
-                    &copy; 2024 SIBSC. All rights reserved.
+                    &copy; <span id="copyYear">2024</span> SIBSC. All rights reserved.
                 </div>
             </div>
         </div>
@@ -427,13 +569,14 @@
     <script>
         AOS.init({ once: true, offset: 50, duration: 800 });
 
-        // 1. 보안: 정보 난독화 (푸터 정보 봇 수집 방지)
+        // 1. 보안: 정보 난독화 (푸터 정보 봇 수집 방지) + 내비게이션
         function loadFooterInfo() {
             const data = {
                 c: "상호: 유한회사 스마트혁신 기업지원센터",
                 r: "대표: 빈성우",
                 n: "사업자등록번호: 568-87-03144",
-                a: "주소: 전북특별자치도 전주시 완산구 용머리로 94, 4층 425호 (효자동1가)"
+                a: "주소: 전북특별자치도 전주시 완산구 용머리로 94, 4층 425호 (효자동1가)",
+                m: ['sibsc_', 'naver.com'].join('@')
             };
             document.getElementById('footer-obf-area').innerHTML = `
                 <div class="flex flex-wrap gap-x-6 gap-y-2">
@@ -443,21 +586,44 @@
                 </div>
                 <div class="flex flex-wrap gap-x-6 gap-y-2">
                     <span>${data.a}</span>
+                    <span>이메일: <a href="mailto:${data.m}" class="hover:text-white underline-offset-2 hover:underline">${data.m}</a></span>
                 </div>
             `;
         }
         loadFooterInfo();
+        document.getElementById('copyYear').textContent = new Date().getFullYear();
 
+
+
+        // 공통: 모바일 메뉴
+        (function () {
+            const btn = document.getElementById('menuBtn');
+            const menu = document.getElementById('mobileMenu');
+            if (!btn || !menu) return;
+            btn.addEventListener('click', () => {
+                const open = menu.classList.toggle('hidden') === false;
+                btn.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+                btn.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+            });
+            menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+                menu.classList.add('hidden');
+                btn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+            }));
+        })();
+
+
+
+        // 모바일 하단 상담 버튼: 히어로 지난 후 노출, 상담 섹션에선 숨김
+        const mobileCta = document.getElementById('mobileCta');
+        const contactSec = document.getElementById('contact');
         window.addEventListener('scroll', () => {
-            const nav = document.getElementById('navbar');
-            if (window.scrollY > 50) {
-                nav.classList.add('nav-scrolled');
-                nav.classList.remove('nav-top');
-            } else {
-                nav.classList.remove('nav-scrolled');
-                nav.classList.add('nav-top');
-            }
-        });
+            const r = contactSec.getBoundingClientRect();
+            const inContact = r.top < window.innerHeight && r.bottom > 0;
+            const show = window.scrollY > window.innerHeight * 0.6 && !inContact;
+            mobileCta.classList.toggle('translate-y-24', !show);
+        }, { passive: true });
+
+
 
         function openModal() {
             document.getElementById('privacyModal').style.display = 'block';
@@ -474,105 +640,6 @@
             }
         }
 
-        const servicesData = [
-            {
-                title: "공장 및 시설 자금 지원",
-                desc: "신축 공장 설립, 이전, 시설 도입을 위한 최적의 자금 로드맵을 제시하며,<br class='hidden md:block'><span class='text-orange-400 font-semibold'>금리 및 자부담 완화, 취득세 감면 혜택</span> 등을 통해 재무 부담을 최소화합니다.",
-                img: "images/s1.jpg?v=2",
-                imgMobile: "images/s1-portrait.jpg?v=2"
-            },
-            {
-                title: "정부 지원 사업 매칭",
-                desc: "무상환 정부 출연금 및 바우처 지원사업 선정을 돕고,<br class='hidden md:block'><span class='text-orange-400 font-semibold'>스마트팩토리 구축, 마케팅, 사업화 자금</span> 등 기업 맞춤형 자금 확보 전략을 수립합니다.",
-                img: "images/s2.jpg?v=2",
-                imgMobile: "images/s2-portrait.jpg?v=2"
-            },
-            {
-                title: "R&D 및 기술 인증",
-                desc: "기업의 기술 고도화를 위한 연구소 설립 및 기술 연구원 역량 강화를 전폭적으로 지원하며,<br class='hidden md:block'><span class='text-orange-400 font-semibold'>벤처, 메인비즈, 이노비즈, ISO</span> 등 핵심 인증 획득으로 기업 가치를 극대화합니다.",
-                img: "images/s3.jpg?v=2",
-                imgMobile: "images/s3-portrait.jpg?v=2"
-            },
-            {
-                title: "세금 감면 컨설팅",
-                desc: "재무제표만으로는 보이지 않는 절세 기회까지, 담당 전문 세무사가 직접 진단합니다.<br class='hidden md:block'><span class='text-orange-400 font-semibold'>세액공제, 준비금 활용, 각종 세금 감면 혜택</span>을 빠짐없이 설계하여 기업의 실질적인 재무 건전성을 높입니다.",
-                img: "images/s4.jpg?v=2",
-                imgMobile: "images/s4-portrait.jpg?v=2"
-            }
-        ];
-
-        let currentServiceIndex = 0;
-        let slideInterval;
-
-        function startAutoSlide() {
-            slideInterval = setInterval(() => {
-                currentServiceIndex = (currentServiceIndex + 1) % servicesData.length;
-                changeService(currentServiceIndex, false);
-            }, 4000);
-        }
-
-        function changeService(index, isManual = true) {
-            currentServiceIndex = index;
-            if (isManual) {
-                clearInterval(slideInterval);
-                startAutoSlide();
-            }
-
-            // 데스크톱 탭 업데이트
-            const tabs = document.querySelectorAll('.service-tab');
-            tabs.forEach((tab, i) => {
-                const title = tab.querySelector('.tab-title');
-                if (i === index) {
-                    tab.className = "service-tab active relative flex items-center justify-center space-x-2 py-3.5 px-6 rounded-full transition-all duration-300 bg-gradient-to-r from-[#624694] to-[#E57D3B] text-white shadow-md z-10 scale-105";
-                    title.className = "tab-title font-bold text-base whitespace-nowrap";
-                } else {
-                    tab.className = "service-tab relative flex items-center justify-center space-x-2 py-3.5 px-6 rounded-full transition-all duration-300 text-white/70 hover:text-white hover:bg-white/10 whitespace-nowrap";
-                    title.className = "tab-title font-medium text-base whitespace-nowrap";
-                }
-            });
-
-            // 모바일 탭 업데이트
-            const tabsM = document.querySelectorAll('.service-tab-m');
-            tabsM.forEach((tab, i) => {
-                if (i === index) {
-                    tab.className = "service-tab-m active shrink-0 flex items-center justify-center w-11 h-11 rounded-full transition-all duration-300 bg-gradient-to-r from-[#624694] to-[#E57D3B] text-white shadow-md";
-                } else {
-                    tab.className = "service-tab-m shrink-0 flex items-center justify-center w-11 h-11 rounded-full transition-all duration-300 bg-black/40 backdrop-blur-md border border-white/20 text-white/80";
-                }
-            });
-
-            const displayImg = document.getElementById('display-img');
-            const displayContent = document.getElementById('display-content');
-            const displayTitle = document.getElementById('display-title');
-            const displayDesc = document.getElementById('display-desc');
-
-            const displayImgM = document.getElementById('display-img-m');
-            const displayTitleM = document.getElementById('display-title-m');
-            const displayDescM = document.getElementById('display-desc-m');
-
-            displayImg.style.opacity = '0.4'; 
-            displayImg.style.transform = 'scale(1)'; 
-            displayContent.style.opacity = '0';
-            displayContent.style.transform = 'translateY(20px)';
-            displayImgM.style.opacity = '0.4';
-            
-            setTimeout(() => {
-                displayImg.src = servicesData[index].img;
-                displayTitle.innerHTML = servicesData[index].title;
-                displayDesc.innerHTML = servicesData[index].desc;
-                displayImg.style.opacity = '1'; 
-                displayImg.style.transform = 'scale(1.05)';
-                displayContent.style.opacity = '1';
-                displayContent.style.transform = 'translateY(0)';
-
-                displayImgM.src = servicesData[index].imgMobile;
-                displayTitleM.innerHTML = servicesData[index].title;
-                displayDescM.innerHTML = servicesData[index].desc;
-                displayImgM.style.opacity = '1';
-            }, 300);
-        }
-
-        startAutoSlide();
 
         // 3. 기업마당(bizinfo.go.kr) 공공데이터 - 최신 지원사업 공고 (전라·충청 지역 필터)
         async function loadBizinfoAnnouncements() {
@@ -628,23 +695,25 @@
                     throw new Error('해당 지역 공고 없음');
                 }
 
+                const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
                 listEl.innerHTML = items.map(item => {
-                    const title = (item.pblancNm || '제목 없음').replace(/<[^>]*>/g, '');
-                    const insttNm = item.jrsdInsttNm || item.excInsttNm || '';
-                    const period = item.reqstBeginEndDe || '상시';
-                    const url = item.pblancUrl || 'https://www.bizinfo.go.kr';
+                    const title = esc((item.pblancNm || '제목 없음').replace(/<[^>]*>/g, ''));
+                    const insttNm = esc(item.jrsdInsttNm || item.excInsttNm || '');
+                    const period = esc(item.reqstBeginEndDe || '상시');
+                    const rawUrl = item.pblancUrl || '';
+                    const url = /^https?:\/\//.test(rawUrl) ? esc(rawUrl) : 'https://www.bizinfo.go.kr';
 
                     return `
-                        <a href="${url}" target="_blank" rel="noopener noreferrer" class="group flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-5 md:p-6 bg-gray-50 hover:bg-gray-100 border border-gray-100 rounded-2xl transition-all duration-300">
+                        <a href="${url}" target="_blank" rel="noopener noreferrer" class="group flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-5 md:p-6 bg-white hover:shadow-lg hover:border-[#F3C9A6] border border-gray-100 rounded-2xl transition-all duration-300">
                             <div class="flex-1 min-w-0">
-                                <p class="font-bold text-gray-900 text-sm md:text-base mb-1.5 break-keep group-hover:text-orange-600 transition-colors">${title}</p>
+                                <p class="font-bold text-gray-900 text-sm md:text-base mb-1.5 break-keep group-hover:text-[#C2621F] transition-colors">${title}</p>
                                 <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs md:text-sm text-gray-500">
                                     <span><i class="fa-solid fa-building mr-1"></i>${insttNm}</span>
                                     <span><i class="fa-regular fa-calendar mr-1"></i>${period}</span>
                                 </div>
                             </div>
                             <div class="shrink-0 self-end sm:self-center">
-                                <span class="inline-flex items-center gap-1 text-xs md:text-sm font-bold text-gray-400 group-hover:text-orange-600 transition-colors">
+                                <span class="inline-flex items-center gap-1 text-xs md:text-sm font-bold text-gray-400 group-hover:text-[#C2621F] transition-colors">
                                     자세히 보기 <i class="fa-solid fa-arrow-right text-xs"></i>
                                 </span>
                             </div>
@@ -658,7 +727,7 @@
                     <div class="text-center py-12 text-gray-400">
                         <i class="fa-solid fa-circle-exclamation text-2xl mb-3"></i>
                         <p class="text-sm md:text-base">공고를 불러오지 못했습니다.</p>
-                        <a href="https://www.bizinfo.go.kr" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 text-orange-600 font-bold text-sm hover:underline">기업마당에서 직접 확인하기 →</a>
+                        <a href="https://www.bizinfo.go.kr" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 text-[#C2621F] font-bold text-sm hover:underline">기업마당에서 직접 확인하기 →</a>
                     </div>
                 `;
             }
